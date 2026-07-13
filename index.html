@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Alfido Tech Task 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Weather App</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="loading" id="loading">Loading...</div>
+        <div class="error" id="error"></div>
+
+        <div class="weather-card" id="weatherCard">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" src="" alt="">
+            <h1 id="temperature"></h1>
+            <p id="description"></p>
+
+            <div class="details">
+                <div class="detail-box">
+                    <p>💧 Humidity</p>
+                    <h3 id="humidity"></h3>
+                </div>
+                <div class="detail-box">
+                    <p>💨 Wind Speed</p>
+                    <h3 id="wind"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
